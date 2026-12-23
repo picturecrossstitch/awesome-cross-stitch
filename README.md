@@ -67,6 +67,7 @@ Screen colors are only close to real thread. When it matters, check against a pr
 ## Learn and ask
 
 - [Lord Libidan](https://lordlibidan.com) - Guides, software reviews and thread tools from a long-time stitcher.
+- [Cross stitch floss calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/) - Free in-browser estimate of how many skeins of floss a chart needs from stitch count, fabric count and strands.
 - [Needlepointers pattern generator list](https://www.needlepointers.com/main/ShowArticles.aspx?NavID=3289) - More than 20 pattern makers, free and paid.
 - [r/CrossStitch](https://www.reddit.com/r/CrossStitch/) - Big, friendly community. Read the [FAQ](https://sites.google.com/view/rcrossstitchfaq) first.
 - [Needle 'n Thread](https://www.needlenthread.com) - Hand embroidery techniques, videos and stitch tutorials.
