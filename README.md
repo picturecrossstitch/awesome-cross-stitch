@@ -27,6 +27,7 @@ Websites that turn a photo into a chart with thread numbers.
 - [Stitchmate](https://stitchmate.app) - Pattern maker and editor that aims for less confetti. Pattern Keeper compatible PDFs.
 - [Xstitchify](https://xstitchify.com) - Charts from photos, text and QR codes, plus a stitch tracker.
 - [Stitchboard](https://www.stitchboard.com) - Free pattern wizard and a large library of user-made patterns.
+- [StitchGrid](https://crostitchpattern.com/photo-to-cross-stitch) - Convert a photo to a DMC chart and use its stitch counts to estimate skeins by color, accounting for thread already on hand.
 
 ## Chart editors
 
