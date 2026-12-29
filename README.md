@@ -49,6 +49,7 @@ Mark off what you've stitched on a PDF chart instead of with a highlighter.
 
 - [Pattern Keeper](https://patternkeeper.app) - Android app that reads PDF charts and tracks progress by color.
 - [Markup R-XP](https://www.markuprxp.com) - Chart markup app for iOS and Android.
+- [Cross Stitch Tracker & Counter](https://play.google.com/store/apps/details?id=com.play3rs.crossstitch) - Android app with a large row counter, a project tracker and a cotton floss colour list to mark the threads you have and still need. Free with ads, optional Pro.
 
 ## Thread color data
 
