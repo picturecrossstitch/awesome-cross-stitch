@@ -56,6 +56,7 @@ Mark off what you've stitched on a PDF chart instead of with a highlighter.
 - [Stitchies thread conversion charts](https://getstitchies.com/tools/printable-charts) - Printable charts for converting between thread brands. CC BY 4.0.
 - [DMC color chart](https://picturecrossstitch.com/dmc-color-chart) - All 489 DMC colors with numbers and names, searchable.
 - [DMC](https://www.dmc.com) - The thread maker's own site.
+- [stitch-palette-data](https://github.com/wangbohua2942/stitch-palette-data) - MIT-licensed JSON dataset with 433 curated thread and bead colors (DMC, Anchor, Cosmo, Perler, Hama, Artkal) plus CIEDE2000 matching and `.oxs` XML helpers.
 
 Screen colors are only close to real thread. When it matters, check against a printed card or the skeins themselves.
 
